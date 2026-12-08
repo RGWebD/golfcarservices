@@ -5,7 +5,7 @@
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 html,body{overflow-x:clip}
 body{margin:0;font-family:var(--fb);font-size:1.02rem;line-height:1.6;color:var(--ink);background:var(--paper)}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 p a:not(.btn),li a:not(.btn),.prose a:not(.btn){color:var(--fair);text-underline-offset:3px}
 h1,h2,h3,h4{font-family:var(--fd);font-weight:700;line-height:1.08;margin:0 0 .5em;letter-spacing:-.01em;font-variation-settings:"opsz" 72}
@@ -462,10 +462,10 @@ p{margin:0 0 1em}
 .tlb .x{top:16px;right:16px}.tlb .pv{left:12px;top:50%;transform:translateY(-50%)}.tlb .nx{right:12px;top:50%;transform:translateY(-50%)}
 @media(max-width:640px){.tlb{padding:60px 10px}}
 /* delivered strip */
-.deliv{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
-.deliv figure{margin:0;border-radius:12px;overflow:hidden;aspect-ratio:3/4;position:relative;background:#ddd}
+.deliv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:960px;margin:0 auto}
+.deliv figure{margin:0;border-radius:12px;overflow:hidden;aspect-ratio:4/3;position:relative;background:#ddd}
 .deliv figure img{width:100%;height:100%;object-fit:cover}
-@media(max-width:800px){.deliv{grid-template-columns:repeat(3,minmax(0,1fr))}.deliv figure:nth-child(n+4){display:none}}
+@media(max-width:640px){.deliv{grid-template-columns:minmax(0,1fr);max-width:480px}}
 /* intro */
 .intro{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:var(--green3);color:#fff;transition:opacity .45s}
 .intro.out{opacity:0;pointer-events:none}
@@ -512,3 +512,13 @@ html:not(.js) [data-r]{opacity:1;transform:none}
 .tags.rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -18px;padding:4px 18px 12px}.tags.rail>*{flex:0 0 86%;scroll-snap-align:center}
 .chipsc>span{padding:6px 9px;font-size:.92rem}}
 @media(min-width:421px){.hticks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* image-ratio audit fixes: natural proportions, no distortion, no tall crops */
+.grid2>img,.lim>div>img,.grid2>div>img{width:100%;height:auto;border-radius:14px}
+.lim-photo img,.split-photo img{width:100%;height:auto;display:block;border-radius:14px}
+.gal.grid{columns:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gal.grid button{margin:0;aspect-ratio:3/2;background:#e7e2d3}
+.gal.grid img{width:100%;height:100%;object-fit:cover}
+.mate .ph{aspect-ratio:4/5}
+.mate .ph img{object-position:50% 15%}
+.ugal .thumbs button{flex:0 0 96px;aspect-ratio:1/1;background:#efeadd}
+.ugal .thumbs img{object-fit:contain}
