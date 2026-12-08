@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /golfcarservices/admin.html
+Sitemap: https://rgwebd.github.io/golfcarservices/sitemap.xml

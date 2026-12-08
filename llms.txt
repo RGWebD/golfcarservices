@@ -1,0 +1,23 @@
+# Golf Car Services, Inc.
+> Family owned and operated authorized Club Car golf car dealer, service center and parts room in Orange Park, Florida, open since February 2007.
+
+- Address: 298 College Drive, Orange Park, FL 32065 (across from the Thrasher-Horne Center)
+- Phone: (904) 213-9000
+- Sales: rob@golfcarservices.com (Rob) · Service: chris@golfcarservices.com (Chris) · Parts: robbie2@golfcarservices.com (Robbie)
+- Hours: Monday–Friday 8 AM–5 PM; closed Saturday and Sunday. Special hours are posted on the site.
+- Google rating: 4.6 from 98 reviews
+
+## Pages
+- [Inventory](https://rgwebd.github.io/golfcarservices/inventory.html)
+- [New Club Car Onward](https://rgwebd.github.io/golfcarservices/new-onward.html)
+- [Limited editions](https://rgwebd.github.io/golfcarservices/limited-edition.html)
+- [Pre-owned & Tempo](https://rgwebd.github.io/golfcarservices/pre-owned.html)
+- [Onward specs](https://rgwebd.github.io/golfcarservices/specs.html)
+- [Custom builds](https://rgwebd.github.io/golfcarservices/custom.html)
+- [Service & repairs](https://rgwebd.github.io/golfcarservices/service.html)
+- [Parts & accessories](https://rgwebd.github.io/golfcarservices/parts.html)
+- [Financing](https://rgwebd.github.io/golfcarservices/financing.html)
+- [About](https://rgwebd.github.io/golfcarservices/about.html)
+- [Reviews](https://rgwebd.github.io/golfcarservices/reviews.html)
+- [Questions](https://rgwebd.github.io/golfcarservices/faq.html)
+- [Contact](https://rgwebd.github.io/golfcarservices/contact.html)
